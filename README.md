@@ -1,4 +1,4 @@
-# pfSense OpenVPN 원격접속 & 방화벽 ACL 실습 (SeSAC 2팀, 2026-09)
+# pfSense OpenVPN 원격접속 & 방화벽 ACL 실습 (2026-09)
 
 > 재택 PC가 OpenVPN 암호화 터널로 사내망에 접속 → 방화벽 ACL로 접근 통제 → **비대칭 라우팅 트러블슈팅**까지.
 > 4인 팀, 1인 1노드. **내 담당: pfSense 방화벽 · VPN 서버.**
